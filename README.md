@@ -2,7 +2,7 @@
 
 This repository contains the code and synthetic example data accompanying the manuscript:
 
-**Transformer representations have task-dependent value for anatomy and patient-reported burden in adult congenital heart disease**
+**Transformer representations show task dependent value across congenital heart disease anatomy and patient reported burden**
 
 William Baxter et al.
 
