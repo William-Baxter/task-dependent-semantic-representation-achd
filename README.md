@@ -6,8 +6,6 @@ This repository contains the code and synthetic example data accompanying the ma
 
 William Baxter et al.
 
-*npj Digital Medicine*
-
 ## Overview
 
 The repository provides a Registry-independent implementation of the computational analyses used to evaluate semantic patient representation, phenotype structure and patient-reported burden, together with held-out clinical validation in adults with congenital heart disease.
